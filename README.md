@@ -29,7 +29,7 @@ Construo fluxos que conectam canais de mensagem, modelos de IA e ferramentas do 
 
 | Projeto | O que é | Impacto |
 | --- | --- | --- |
-| [Sexta-feira (JARVIS)](https://github.com/ruankill-sys/sexta-feira-jarvis) | Assistente de voz para Android com palavra de ativação "Sexta-feira" e motor de automações próprio | Transforma um comando falado em uma tarefa executada no celular (abrir WhatsApp/Telegram, ligar, enviar mensagem), com registro de confiança e tempo de cada etapa |
+| [Sexta-feira (JARVIS)](https://granite-sand-green-shadow.grok.me/) | Assistente de voz para Android com palavra de ativação "Sexta-feira" e motor de automações próprio | Transforma um comando falado em uma tarefa executada no celular (abrir WhatsApp/Telegram, ligar, enviar mensagem), com registro de confiança e tempo de cada etapa |
 | [Ponto Alto · Prevenção de Perdas](https://spark-fern-pearl-nova.grok.me) | App web para a equipe de prevenção de perdas de uma rede varejista ([demo online](https://spark-fern-pearl-nova.grok.me)) | Organiza auditorias e tarefas com prazo, lembra os fiscais antes do vencimento e alerta o gerente regional sobre tarefas atrasadas |
 | [Classificador de leads com IA (n8n)](https://github.com/ruankill-sys/n8n-lead-classifier) | Workflow n8n: webhook → LLM (Gemini) → Google Sheets → alerta para lead quente | Mostra na prática a integração webhook + IA + planilha que empresas usam para triagem de leads |
 
@@ -53,7 +53,7 @@ I build workflows that connect messaging channels, AI models and everyday busine
 **Open to remote work** in AI integration and automation with n8n and Zapier.
 
 **Featured projects**
-- **Sexta-feira (JARVIS)**: Android voice assistant (wake word "Sexta-feira") with its own Tasker-style automation engine. An LLM interprets each spoken command and the engine runs it on the phone, logging confidence and per-stage timings.
+- [**Sexta-feira (JARVIS)**](https://granite-sand-green-shadow.grok.me/): Android voice assistant (wake word "Sexta-feira") with its own Tasker-style automation engine. An LLM interprets each spoken command and the engine runs it on the phone, logging confidence and per-stage timings.
 - [**Ponto Alto · Loss Prevention**](https://spark-fern-pearl-nova.grok.me): web app for a retail chain's loss-prevention team, with store audits, tasks with deadlines, reminders for inspectors and overdue alerts for the regional manager.
 - [**AI lead classifier (n8n)**](https://github.com/ruankill-sys/n8n-lead-classifier): webhook → LLM (Gemini) → Google Sheets → alert for hot leads.
 
